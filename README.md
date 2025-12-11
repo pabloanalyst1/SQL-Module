@@ -1,38 +1,37 @@
 # Overview
 
-{Important! Do not say in this section that this is college assignment. Talk about what you are trying to accomplish as a software engineer to further your learning.}
+This project focuses on building a functional software application that interacts directly with a SQL relational database.
+The software demonstrates the ability to create SQL commands in Python, submit them to the database, and process the returned results to generate meaningful output for the user.
 
-{Provide a description of the software that you wrote and how it integrates with a SQL Relational Database. Describe how to use your program.}
-
-{Describe your purpose for writing this software.}
-
-{Provide a link to your YouTube demonstration. It should be a 4-5 minute demo of the software running, a walkthrough of the code, and a view of how created the Relational Database.}
+The purpose of this software is to strengthen my skills as a backend developer by learning how real applications communicate with relational databases. It allows users to run queries, insert new data, update existing records, delete rows, and perform aggregate analysis through a simple menu-driven interface.
 
 [Software Demo Video](http://youtube.link.goes.here)
 
 # Relational Database
 
-{Describe the relational database you are using.}
-
-{Describe the structure (tables) of the relational database that you created.}
+The relational database used for this project is MySQL, running locally on my machine, it uses a single schema named videogames_db, which stores a dataset of video game sales.
 
 # Development Environment
 
-{Describe the tools that you used to develop the software}
+Tools used:
+- Visual Studio Code – main editor
+- MySQL Workbench – database management and data import
+- Python 3 – primary programming language
 
-{Describe the programming language that you used and any libraries.}
+Libraries used: 
+- mysql-connector-python
 
 # Useful Websites
 
 {Make a list of websites that you found helpful in this project}
 
-- [Web Site Name](http://url.link.goes.here)
-- [Web Site Name](http://url.link.goes.here)
+- [MySQL Documentation](https://dev.mysql.com/doc/)
+- [Connector Guide](https://dev.mysql.com/doc/connector-python/en/)
 
 # Future Work
 
 {Make a list of things that you need to fix, improve, and add in the future.}
 
-- Item 1
-- Item 2
-- Item 3
+- Create a graphical user interface instead of a terminal-based menu
+- Add error handling for invalid user input
+- Replace hard-coded inserts with user-driven forms
